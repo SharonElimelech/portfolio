@@ -317,8 +317,8 @@ export default function HeroSection() {
         {/* Main Title Block */}
         <div className="max-w-5xl">
           {/* Pills */}
-          <div className="flex flex-wrap gap-3 mb-8">
-            {['Full-Stack & AI Engineer', 'Developer @ Landly', 'B.Sc. CS @ HIT', 'Shayetet 13 Veteran'].map((pill) => (
+          <div className="flex flex-wrap gap-3 mb-8 md:mb-4">
+            {['Full-Stack Developer', 'Developer @ Landly', 'B.Sc. CS @ HIT', 'Shayetet 13 Veteran'].map((pill) => (
               <span
                 key={pill}
                 className="hero-pill px-4 py-1.5 border border-crimson/40 text-crimson font-mono text-[10px] tracking-[0.2em] uppercase bg-crimson/5"
@@ -358,14 +358,15 @@ export default function HeroSection() {
           </div>
 
           {/* Subtitle */}
-          <div className="mt-8 ml-1">
+          <div className="mt-8 md:mt-5 ml-1">
             <p className="hero-subtitle font-oswald text-lg md:text-xl tracking-[0.3em] text-crimson uppercase">
-              Full-Stack &amp; AI Engineer · CS Student @ HIT
+              Full-Stack Developer{' '}
+              <span className="block">Third-Year Computer Science Student</span>
             </p>
             <p className="hero-subtitle font-space text-sm md:text-base text-ash mt-3 max-w-xl leading-relaxed">
               I build full-stack products with AI inside — and make sure the AI can be
               trusted. Developer at Landly, builder of a law firm&apos;s WhatsApp AI agent
-              and CRM, co-founder of MathGen.
+              and CRM, and of MathGen with one partner.
             </p>
           </div>
         </div>

@@ -1,6 +1,6 @@
-# Sharon Elimelech — Full-Stack & AI Engineer
+# Sharon Elimelech — Full-Stack Developer · Third-Year Computer Science Student
 
-> Full-stack engineer who builds products with LLMs inside and makes the AI trustworthy. Developer at Landly, B.Sc. Computer Science student at HIT, Shayetet 13 veteran. Based in Israel. Available full-time for junior and student roles.
+> Full-stack developer who builds products with LLMs inside and makes the AI trustworthy. Developer at Landly, B.Sc. Computer Science student at HIT, Shayetet 13 veteran. Based in Israel. Available full-time for junior and student roles.
 
 ## Work
 
@@ -10,8 +10,7 @@
 ## Projects
 
 - [WhatsApp AI Customer-Service Bot](https://github.com/SharonElimelech/whatsapp-ai-service-bot): Node.js, WhatsApp Cloud API, tool-calling LLM agent with an approved knowledge base and human escalation.
-- [JobPilot](https://github.com/SharonElimelech/jobpilot): autonomous job-search agent scoring postings with Claude structured outputs.
-- MathGen (co-founder): worksheet generator built on 101,720 AI-generated exercises, each verified by SymPy.
+- MathGen (built with one partner): worksheet generator with more than 200,000 AI-generated exercises, each verified by SymPy.
 
 ## Contact
 

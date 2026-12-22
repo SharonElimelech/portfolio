@@ -6,7 +6,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const METRICS = [
   { label: 'PRs merged at Landly in my first 4 weeks', value: 20, suffix: '', chart: 'line' },
-  { label: 'AI-generated exercises verified by SymPy', value: 101720, suffix: '', chart: 'bar' },
+  { label: 'AI-generated exercises verified by SymPy', value: 200000, suffix: '+', chart: 'bar' },
   { label: 'Systems in daily production use', value: 3, suffix: '', chart: 'area' },
 ];
 
@@ -319,7 +319,6 @@ export default function TransmissionSection() {
                       <div className="text-ghost/40 ml-4">drwxr-xr-x  whatsapp-ai-bot/</div>
                       <div className="text-ghost/40 ml-4">drwxr-xr-x  insolvency-crm/</div>
                       <div className="text-ghost/40 ml-4">drwxr-xr-x  mathgen/</div>
-                      <div className="text-ghost/40 ml-4">drwxr-xr-x  jobpilot/</div>
                       <div className="mt-4 text-crimson/60">$ cat mission.txt</div>
                       <div className="text-ghost/50 ml-4 mt-2 max-w-xs">
                         Full-stack products with AI inside, verified before they ship.

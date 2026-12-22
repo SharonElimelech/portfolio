@@ -30,29 +30,6 @@ const arsenalCards: ArsenalCard[] = [
     featured: true,
   },
   {
-    title: 'MathGen',
-    subtitle: 'Co-founder · Astro · Cloudflare · Python · SymPy',
-    description:
-      'Worksheets for math teachers, generated from a bank of AI-written exercises that nobody has to trust blindly: SymPy verifies every answer and a person approves every batch before it merges. Private beta.',
-    stats: [
-      { label: 'Exercises', value: '101,720' },
-      { label: 'My merged PRs', value: '178' },
-    ],
-    icon: '◉',
-  },
-  {
-    title: 'JobPilot',
-    subtitle: 'Autonomous agent · TypeScript · Claude · Supabase',
-    description:
-      'Scans 4 Israeli job sources every 2 hours, scores each posting against my CV with Claude structured outputs and pings me on Telegram at 70+ — with ghost-job detection and a Next.js dashboard.',
-    stats: [
-      { label: 'Sources', value: '4' },
-      { label: 'Scan', value: 'Every 2h' },
-    ],
-    icon: '◆',
-    link: 'https://github.com/SharonElimelech/jobpilot',
-  },
-  {
     title: 'Insolvency Case-Management CRM',
     subtitle: 'Electron · React · TypeScript · SQLite · Supabase',
     description:
@@ -63,6 +40,18 @@ const arsenalCards: ArsenalCard[] = [
     ],
     icon: '◇',
     link: 'https://github.com/SharonElimelech/crm-cloud',
+    featured: true,
+  },
+  {
+    title: 'MathGen',
+    subtitle: 'Built with one partner · Astro · Cloudflare · Python · SymPy',
+    description:
+      'Worksheets for math teachers, generated from a bank of AI-written exercises that nobody has to trust blindly: SymPy verifies every answer and a person approves every batch before it merges. Private beta.',
+    stats: [
+      { label: 'Exercises', value: '200,000+' },
+      { label: 'My merged PRs', value: '178' },
+    ],
+    icon: '◉',
   },
   {
     title: 'Math Tutor App',
