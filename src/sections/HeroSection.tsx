@@ -297,8 +297,9 @@ export default function HeroSection() {
       )}
 
       {/* ═══ LAYER 2 — Typography + Content (z-10) with 3D tilt ═══ */}
+      {/* On short laptop screens the bottom padding keeps the text clear of the info cards. */}
       <motion.div
-        className="relative z-10 w-full min-h-screen flex flex-col justify-center px-6 md:px-16 lg:px-24 pt-24 max-w-[1920px] mx-auto"
+        className="relative z-10 w-full min-h-screen flex flex-col justify-center px-6 md:px-16 lg:px-24 pt-24 md:[@media(max-height:850px)]:pb-36 max-w-[1920px] mx-auto"
         style={{
           y: typographyY,
           rotateX: typoRotateX,

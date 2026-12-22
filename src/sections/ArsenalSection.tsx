@@ -20,7 +20,7 @@ const arsenalCards: ArsenalCard[] = [
     title: 'WhatsApp AI Customer-Service Bot',
     subtitle: 'In production · Node.js · WhatsApp Cloud API · Claude / Gemini',
     description:
-      'A law firm needed every WhatsApp lead answered — including after hours. The agent answers 24/7 only from an approved knowledge base, hands off to the lawyer with the full transcript through tool calling, and runs the lead flow end to end. HMAC-verified webhooks, de-dup, rate limits and a multi-provider LLM chain with automatic fallback, so no lead is lost.',
+      'A law firm needed every WhatsApp lead answered — including after hours. The agent answers 24/7 only from an approved knowledge base, hands off to the lawyer with the full transcript through tool calling, and runs the lead flow end to end. HMAC-verified webhooks, de-dup, rate limits and a multi-provider LLM chain with automatic fallback.',
     stats: [
       { label: 'Status', value: 'Live' },
       { label: 'Availability', value: '24/7' },
@@ -46,10 +46,10 @@ const arsenalCards: ArsenalCard[] = [
     title: 'MathGen',
     subtitle: 'Built with one partner · Astro · Cloudflare · Python · SymPy',
     description:
-      'Worksheets for math teachers, generated from a bank of AI-written exercises that nobody has to trust blindly: SymPy verifies every answer and a person approves every batch before it merges. Private beta.',
+      'Worksheets for math teachers, generated from a bank of AI-written exercises that nobody has to trust blindly: SymPy verifies every answer. Private beta.',
     stats: [
       { label: 'Exercises', value: '200,000+' },
-      { label: 'My merged PRs', value: '178' },
+      { label: 'My merged PRs', value: '644' },
     ],
     icon: '◉',
   },
